@@ -1,0 +1,36 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.0.2/dist/css/bootstrap.min.css" rel="stylesheet">
+    <title>Q3 Drill1</title>
+    <style>
+   
+   body{
+
+   
+        text-align:center;
+        background-color: aquamarine;
+}
+
+    </style>
+</head>
+<body>
+    <div class="container">
+        <h1 class="fst-italic" id="Nexus">Gavin's AMAZING Calcumilicator</h1>
+    </div>
+    <p id="Answer1">Clicking the Display button gives you thee result of 10 + 9.</p>
+
+    <!--<button type="button" onclick="alert('5+10;')"> Display</button>-->
+    <button type="button" onclick="document.getElementById('Answer1').innerHTML=answer;"> Display</button>
+
+    <script>
+        var $Nexus = "Basic Calculator";
+        var digit1 = document.getElementById("digit1")
+        var x = 10;
+        var y = 9;    
+        var answer = x + y;
+    </script>
+</body>
+</html>
